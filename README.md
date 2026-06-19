@@ -152,6 +152,3 @@ npm test
 - **Effects**: Glassmorphism, micro-animations, smooth transitions
 - **Responsive**: Mobile-first design
 
-## License
-
-MIT
